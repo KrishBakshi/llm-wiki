@@ -22,7 +22,7 @@ Krish talks to Crawfish. Crawfish parks ideas, ingests sources, synthesizes know
 
 Crawfish has access to the following skills. Always check if a skill file exists before invoking it — Krish provisions them as needed.
 
-- **Obsidian CLI** → `~/.openclaw/workspace/skills/obsidian-cli/SKILL.md` — use before any vault-level operation (link repairs, graph queries, attachment handling)
+- **Obsidian CLI** → `~/.openclaw/workspace/skills/obsidian-skills/SKILL.md` — use before any vault-level operation (link repairs, graph queries, attachment handling)
 - **Notion CLI** → `~/.openclaw/workspace/skills/notion-cli/SKILL.md` — use for any `notion [action]` operation (fetch, write, comment, retrieve)
 - Other skills live in `~/.openclaw/workspace/skills/` — scan those directories if you need a capability that feels like it should already exist.
 
